@@ -1,0 +1,330 @@
+{
+  "8shaku": {
+    "title": "八尺ぷみ様",
+    "updated": "2026-12-26"
+  },
+  "anna-barcelona": {
+    "title": "アンナちゃんの芸術ナゾトキ バルセロナ編",
+    "updated": "2026-12-20"
+  },
+  "anna-holland": {
+    "title": "アンナちゃんの芸術ナゾトキ オランダ編",
+    "updated": "2026-12-20"
+  },
+  "anna-milano": {
+    "title": "アンナちゃんの芸術ナゾトキ ミラノ編",
+    "updated": "2026-12-20"
+  },
+  "anna-norway": {
+    "title": "アンナちゃんの芸術ナゾトキ ノルウェー編",
+    "updated": "2026-12-20"
+  },
+  "anna-paris": {
+    "title": "アンナちゃんの芸術ナゾトキ パリ編",
+    "updated": "2026-12-20"
+  },
+  "anna-taipei": {
+    "title": "アンナちゃんの芸術ナゾトキ 台北編",
+    "updated": "2026-12-20"
+  },
+  "anna-talk": {
+    "title": "アンナトーク",
+    "updated": "2026-12-26"
+  },
+  "antenna-natsu": {
+    "title": "アンテナの夏",
+    "updated": "2026-12-26"
+  },
+  "buyao-musou": {
+    "title": "不要無双",
+    "updated": "2026-12-15"
+  },
+  "cookie": {
+    "title": "リーベとまるてんのクッキーやさん",
+    "updated": "2026-12-26"
+  },
+  "daichingen": {
+    "title": "ダイチンゲンの伝説",
+    "updated": "2026-12-19"
+  },
+  "daremoinai": {
+    "title": "そして誰もいなくなったんだ～よ",
+    "updated": "2026-12-26"
+  },
+  "eki-nazo": {
+    "title": "まんじろうとまんなの駅ナゾ",
+    "updated": "2026-12-19"
+  },
+  "exit": {
+    "title": "Exit",
+    "updated": "2026-12-26"
+  },
+  "goto-nazotoki": {
+    "title": "後藤教授のナゾトキ心霊調査",
+    "updated": "2026-12-19"
+  },
+  "goto-nazotoki2": {
+    "title": "後藤教授のナゾトキ心霊調査2",
+    "updated": "2026-12-19"
+  },
+  "goto-nazotoki3": {
+    "title": "後藤教授のナゾトキ心霊調査3",
+    "updated": "2026-12-19"
+  },
+  "goto-nazotoki4": {
+    "title": "後藤教授のナゾトキ心霊調査4",
+    "updated": "2026-12-19"
+  },
+  "goto-nazotoki5": {
+    "title": "後藤教授のナゾトキ心霊調査5",
+    "updated": "2026-12-19"
+  },
+  "gtl": {
+    "title": "GTL グランド・セフト・リーベ",
+    "updated": "2026-12-19"
+  },
+  "gtl2": {
+    "title": "GTL2 グランド・セフト・リーベ2",
+    "updated": "2026-12-19"
+  },
+  "gtl3": {
+    "title": "GTL3 グランド・セフト・リーベ3 〜日本の田舎編〜",
+    "updated": "2026-12-26"
+  },
+  "jecco-brothers": {
+    "title": "ジェコブラザーズ",
+    "updated": "2026-12-19"
+  },
+  "jecco-fighter": {
+    "title": "ジェッコファイター",
+    "updated": "2026-12-26"
+  },
+  "jecco-muso": {
+    "title": "ジェッコ無双",
+    "updated": "2026-12-05"
+  },
+  "kanji": {
+    "title": "漢字よみクイズ",
+    "updated": "2026-12-04"
+  },
+  "kanri-supermarket": {
+    "title": "スーパーカンリ",
+    "updated": "2026-12-19"
+  },
+  "kanri-tokyo": {
+    "title": "KNR東京",
+    "updated": "2026-12-05"
+  },
+  "kieta-manna": {
+    "title": "消えたまんなお嬢様",
+    "updated": "2026-12-05"
+  },
+  "kinshikou-remaster": {
+    "title": "ぷみはキンシコウ リマスター",
+    "updated": "2026-12-26"
+  },
+  "kirakira-fuwafuwa": {
+    "title": "キラキラ ふわふわ",
+    "updated": "2026-12-20"
+  },
+  "kossori-wannyan": {
+    "title": "MRHRとSRVNのこっそりワンニャン",
+    "updated": "2026-12-20"
+  },
+  "krk-igaku": {
+    "title": "ドクターKRKの医学ナゾトキ",
+    "updated": "2026-12-26"
+  },
+  "kyuiranian": {
+    "title": "吸イラニアン現る",
+    "updated": "2026-12-17"
+  },
+  "legend-of-manna": {
+    "title": "レジエンドオブまんな",
+    "updated": "2026-12-04"
+  },
+  "manatsu-okujo": {
+    "title": "真夏の夜の屋上ダンス",
+    "updated": "2026-12-20"
+  },
+  "manna-bouken": {
+    "title": "マンナー・テール",
+    "updated": "2026-12-19"
+  },
+  "manna-craft": {
+    "title": "マンナクラフト",
+    "updated": "2026-12-18"
+  },
+  "midsummer": {
+    "title": "真夏の夜の夢",
+    "updated": "2026-12-26"
+  },
+  "mimizu-mansion": {
+    "title": "みみずマンション",
+    "updated": "2026-12-04"
+  },
+  "move-castle": {
+    "title": "まんじろの 動く城",
+    "updated": "2026-12-26"
+  },
+  "oekaki-manna": {
+    "title": "お絵描きまんなちゃん",
+    "updated": "2026-12-04"
+  },
+  "ororo-remaster": {
+    "title": "オロロ リマスター",
+    "updated": "2026-12-26"
+  },
+  "pocket-pumid": {
+    "title": "ポケット・プミード",
+    "updated": "2026-12-18"
+  },
+  "pumi-dance": {
+    "title": "ぷみダンスダンスレボリューション",
+    "updated": "2026-12-18"
+  },
+  "pumi-flight": {
+    "title": "ぷみフライト",
+    "updated": "2026-12-20"
+  },
+  "pumi-greek": {
+    "title": "ぷみちゃんのギリシャ文字クイズ",
+    "updated": "2026-12-17"
+  },
+  "pumi-mahjong": {
+    "title": "まんな麻雀",
+    "updated": "2026-12-26"
+  },
+  "pumi-mania": {
+    "title": "ぷみーとマニア8dx",
+    "updated": "2026-12-18"
+  },
+  "pumi-okaasan-obachan": {
+    "title": "ぷみとお母さんとおばあちゃん",
+    "updated": "2026-12-26"
+  },
+  "pumi-oregon": {
+    "title": "ぷみちゃん in オレゴン",
+    "updated": "2026-12-26"
+  },
+  "pumi-pachinko": {
+    "title": "ぷみパチンコ",
+    "updated": "2026-12-26"
+  },
+  "pumi-potter": {
+    "title": "プミーポッターと賢者の石",
+    "updated": "2026-12-26"
+  },
+  "pumi-potter2": {
+    "title": "プミーポッターと秘密の部屋",
+    "updated": "2026-12-26"
+  },
+  "pumi-potter3": {
+    "title": "プミーポッターと プミカバンの囚人",
+    "updated": "2026-12-26"
+  },
+  "pumi-potter4": {
+    "title": "プミーポッターと 炎のゴブレット",
+    "updated": "2026-12-26"
+  },
+  "pumi-potter5": {
+    "title": "プミーポッターと 不死鳥の騎士団",
+    "updated": "2026-12-26"
+  },
+  "pumi-potter6": {
+    "title": "プミーポッターと 謎のプリンス",
+    "updated": "2026-12-26"
+  },
+  "pumi-potter7": {
+    "title": "プミーポッターと 死の秘宝",
+    "updated": "2026-12-26"
+  },
+  "pumi-sports": {
+    "title": "まんなとまんじろうのぷみスポーツ",
+    "updated": "2026-12-20"
+  },
+  "pumi-taiko": {
+    "title": "ぷみちゃんの どんどこ たいこ",
+    "updated": "2026-12-18"
+  },
+  "pumi-uta": {
+    "title": "ぷみのうた",
+    "updated": "2026-12-20"
+  },
+  "pumieren": {
+    "title": "葬送のプミーレン",
+    "updated": "2026-12-26"
+  },
+  "pumipumi": {
+    "title": "ぷみぷみ",
+    "updated": "2026-12-18"
+  },
+  "pumiranian2": {
+    "title": "まんなのぷみらにあん2",
+    "updated": "2026-12-04"
+  },
+  "pumish-sisters": {
+    "title": "ぷみっしゅシスターズ",
+    "updated": "2026-12-17"
+  },
+  "puyao-camera": {
+    "title": "プーヤオの不思議なカメラ",
+    "updated": "2026-12-26"
+  },
+  "rhythm-pumipumi": {
+    "title": "リズムぷみぷみ",
+    "updated": "2026-12-26"
+  },
+  "seijaku": {
+    "title": "静寂",
+    "updated": "2026-12-26"
+  },
+  "slider-free-form": {
+    "title": "さりちっちのすべり台ジャンプ自由形",
+    "updated": "2026-12-19"
+  },
+  "street-danmaku": {
+    "title": "まんなぷみの弾幕ストリート",
+    "updated": "2026-12-19"
+  },
+  "street-village": {
+    "title": "まんなと神様とまんじろう",
+    "updated": "2026-12-04"
+  },
+  "suineko": {
+    "title": "吸い猫",
+    "updated": "2026-12-18"
+  },
+  "suineko2": {
+    "title": "吸い猫2",
+    "updated": "2026-12-26"
+  },
+  "swiss-tetsudo": {
+    "title": "スイス・リーベ社長鉄道",
+    "updated": "2026-12-19"
+  },
+  "tengoku-pumikyo": {
+    "title": "天国大ぷみ境",
+    "updated": "2026-12-26"
+  },
+  "tsurara-yoru": {
+    "title": "つららの夜",
+    "updated": "2026-12-26"
+  },
+  "urban-saiban": {
+    "title": "まんなぷみのアーバン裁判",
+    "updated": "2026-12-20"
+  },
+  "ystk-ongaku": {
+    "title": "YSTK先生の音楽ナゾトキ",
+    "updated": "2026-12-19"
+  },
+  "ystk-ongaku2": {
+    "title": "YSTK先生の音楽ナゾトキ2",
+    "updated": "2026-12-26"
+  },
+  "ystkmin": {
+    "title": "YST民",
+    "updated": "2026-12-18"
+  }
+}
